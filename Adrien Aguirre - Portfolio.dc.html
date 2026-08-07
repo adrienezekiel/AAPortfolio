@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f5d6da"/>
+  <text x="200" y="252" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="176" fill="#43302e" text-anchor="middle">AA</text>
+</svg>
+</template>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/motion.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/elevation.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/patterns.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/base.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/styles.css">
+  <script src="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/_ds_bundle.js"></script>
+  <script src="image-slot.js"></script>
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--surface-page); color: var(--text-body); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    img { max-width: 100%; display: block; }
+    a { color: var(--espresso); text-decoration: none; }
+    a:hover { color: var(--rose-deep); }
+    section[id] { scroll-margin-top: 92px; }
+    .ig-cell { min-width: 0; }
+    .ig-cell .instagram-media, .ig-cell iframe.instagram-media { min-width: 0 !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; }
+    @media (max-width: 960px) { .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+    @media (max-width: 560px) { :root { --gutter: 22px; } .ig-grid { grid-template-columns: 1fr !important; } }
+    .accent { font-family: var(--font-accent); font-style: italic; font-weight: 400; letter-spacing: var(--track-accent); }
+    .work-media [data-playbadge] { display: none !important; }
+    .work-media image-slot[data-filled] + [data-playbadge] { display: flex !important; }
+    header:not(.parasol-header) { background: #43302e; }
+    :root {
+      --blush: oklch(90% 0.05 14);
+      --blush-soft: oklch(95.5% 0.028 20);
+      --rose: oklch(70% 0.13 12);
+      --rose-deep: oklch(55% 0.155 15);
+      --surface-frame: var(--blush);
+      --surface-frame-alt: var(--blush-soft);
+      --surface-cool: var(--blush);
+      --surface-inquiry: var(--blush-soft);
+      --powder-tint: color-mix(in oklab, var(--blush) 60%, transparent);
+      --rule-accent: var(--rose-deep);
+      --text-accent: var(--rose-deep);
+      --image-tint: var(--blush);
+      --focus-ring: var(--rose-deep);
+    }
+  </style>
+</helmet>
+<div data-document-role="page" data-label="Adrien Aguirre — Portfolio" style="--blush: {{ blush }}; --blush-soft: {{ blushSoft }}; --rose: {{ rose }}; --rose-deep: {{ roseDeep }};">
+
+  <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.NavBar" brand="Adrien Aguirre" links="{{ navLinks }}" cta="{{ navCta }}" tone="field" hint-size="100%,72px"></x-import>
+
+  <section id="top" style="background: var(--surface-hero); position: relative; overflow: hidden;">
+    <div style="max-width: var(--container); margin: 0 auto; padding: var(--sp-6) var(--gutter) var(--sp-8); display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: var(--sp-7); align-items: center; min-height: auto;">
+      <div style="display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-5);">
+        <p style="margin: 0; font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--buttermilk-70);">{{ kicker }}</p>
+        <h1 style="margin: 0; font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-xl); line-height: var(--lh-display); letter-spacing: var(--track-display); color: var(--paper); text-wrap: balance;">I make boutique studios look <span class="accent" style="color: var(--buttermilk);">as good online</span> as they feel in the room.</h1>
+        <p style="margin: 0; max-width: 42ch; font-size: var(--fs-body-l); line-height: 1.5; color: var(--paper-70);">Content creator in Modesto. I plan, script, film and edit the short-form video and paid social that keep boutique studios booked and their classes full.</p>
+        <div style="display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; margin-top: var(--sp-1);">
+          <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.Button" tone="paper" href="#work" hint-size="150px,48px">See the work</x-import>
+          <a href="#contact" style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper);">Get in touch</a>
+        </div>
+        <p style="margin: 0; margin-top: var(--sp-3); padding-top: var(--sp-4); border-top: var(--hairline-on-deep); width: 100%; max-width: 46ch; font-family: var(--font-sans); font-size: var(--fs-body-s); line-height: 1.7; color: var(--paper-70);">Instagram &amp; TikTok @xdrien &nbsp;·&nbsp; Modesto, California &nbsp;·&nbsp; (209) 481-9342 &nbsp;·&nbsp; adrien@delsoulcollective.com</p>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3);">
+        <div style="grid-column: 1 / -1;">
+          <div style="position: relative; overflow: hidden; border-radius: var(--radius-1); background: var(--blush); aspect-ratio: 4 / 5;"><image-slot id="hero-1" shape="rect" fit="contain" radius="0" placeholder="A recent reel" style="position: absolute; inset: 0; width: 100%; height: 100%;"></image-slot></div>
+        </div>
+        <div data-vidslot style="position: relative; overflow: hidden; border-radius: var(--radius-1); background: var(--blush); aspect-ratio: 4 / 5;">
+            <video id="hero-vid-2" src="assets/hero-clip-a.mp4" playsinline muted loop autoplay preload="metadata" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #43302e; display: block;"></video>
+            <div data-vidph style="position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: var(--sp-2); color: var(--mocha); cursor: pointer;">
+              <span style="width: 52px; height: 52px; border-radius: 50%; background: color-mix(in oklab, var(--espresso) 20%, transparent); display: flex; align-items: center; justify-content: center;"><span style="width: 0; height: 0; border-left: 15px solid var(--espresso); border-top: 9px solid transparent; border-bottom: 9px solid transparent; margin-left: 4px;"></span></span>
+              <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label);">Drop a video</span>
+            </div>
+            <input type="file" accept="video/mp4,video/quicktime,.mp4,.mov,.m4v,.webm,video/*" style="display: none;">
+          </div>
+        <div data-vidslot style="position: relative; overflow: hidden; border-radius: var(--radius-1); background: var(--blush); aspect-ratio: 9 / 16;">
+            <video id="hero-vid-3" src="assets/hero-clip-b.mp4" playsinline muted loop autoplay preload="metadata" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #43302e; display: block;"></video>
+            <div data-vidph style="position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: var(--sp-2); color: var(--mocha); cursor: pointer;">
+              <span style="width: 52px; height: 52px; border-radius: 50%; background: color-mix(in oklab, var(--espresso) 20%, transparent); display: flex; align-items: center; justify-content: center;"><span style="width: 0; height: 0; border-left: 15px solid var(--espresso); border-top: 9px solid transparent; border-bottom: 9px solid transparent; margin-left: 4px;"></span></span>
+              <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label);">Drop a video</span>
+            </div>
+            <input type="file" accept="video/mp4,video/quicktime,.mp4,.mov,.m4v,.webm,video/*" style="display: none;">
+          </div>
+      </div>
+    </div>
+    <div style="height: var(--sp-2); background-image: var(--stripe-band); background-size: calc(var(--stripe-w) * 2) 100%;"></div>
+  </section>
+
+  <section style="background: var(--espresso-deep); color: var(--paper); padding: var(--sp-8) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-7);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--sp-6); align-items: end;">
+        <div style="display: flex; flex-direction: column; gap: var(--sp-2);">
+          <span data-countup="2000000" data-format="short" data-suffix="+" style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: clamp(84px, 13vw, 208px); line-height: 0.84; letter-spacing: -0.045em; color: var(--buttermilk);">2M+</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label-l); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Views in the last 90 days</span>
+        </div>
+        <p style="margin: 0; max-width: 34ch; font-size: var(--fs-body-l); line-height: 1.5; color: var(--paper-70);">Across every account I run: <span class="accent" style="color: var(--buttermilk);">reach that turns into booked appointments</span> and sold-out events.</p>
+      </div>
+      <div style="height: var(--rule-w); background: var(--border-on-deep);"></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--sp-6);">
+        <div style="display: flex; flex-direction: column; gap: var(--sp-1);">
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: clamp(40px, 5vw, 62px); line-height: 1; color: var(--buttermilk);">6</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Platforms managed</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: var(--sp-1);">
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: clamp(40px, 5vw, 62px); line-height: 1; color: var(--buttermilk);">3</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Clinic locations</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: var(--sp-1);">
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: clamp(40px, 5vw, 62px); line-height: 1; color: var(--buttermilk);">2</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Brands I create for</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: var(--sp-1);">
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: clamp(40px, 5vw, 62px); line-height: 1; color: var(--buttermilk);">90</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Days to 2M views</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--buttermilk); padding: var(--sp-4) 0; border-top: 1px solid var(--espresso-12); border-bottom: 1px solid var(--espresso-12);">
+    <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.Marquee" items="{{ platforms }}" tone="deep" hint-size="100%,32px"></x-import>
+  </section>
+
+  <section id="work" data-reveal style="background: var(--surface-page); padding: var(--sp-8) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-7);">
+      <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.SectionHeader" title="Selected work" size="l" hint-size="100%,150px"></x-import>
+      <div class="ig-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-4); align-items: start;">
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Reel · @delsoulcollective</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbUgX20RIkN/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Reel · @delsoulcollective</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DaJcqcrhN9v/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Post · @delsoulcollective</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DXc6r_0Dy81/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Post · @delsoulcollective</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DaI0PbVmllp/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Reel · @aestheticlab_giftynp</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbtF8lyhHv_/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Reel · @aestheticlab_giftynp</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Da309BkvQuw/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Post · @aestheticlab_giftynp</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DbewukolBLT/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+        <div class="ig-cell" style="display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0;">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Reel · @aestheticlab_giftynp</span>
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dbdr-kvI4rL/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:4px; box-shadow:none; margin:0; padding:0; width:100%; min-width:0; max-width:100%;"></blockquote>
+        </div>
+      </div>
+      <div style="display: flex; gap: var(--sp-5); flex-wrap: wrap; align-items: baseline; padding-top: var(--sp-2); border-top: var(--hairline);">
+        <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Watch more</span>
+        <a href="https://www.instagram.com/aestheticlab_giftynp/" style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--espresso);" style-hover="color: var(--rose-deep);">@aestheticlab_giftynp</a>
+        <a href="https://www.instagram.com/delsoulcollective/" style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--espresso);" style-hover="color: var(--rose-deep);">@delsoulcollective</a>
+        <a href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=page&sort_data%5Bdirection%5D=desc&sort_data%5Bmode%5D=total_impressions&view_all_page_id=102614461860393" target="_blank" rel="noopener" style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--espresso);" style-hover="color: var(--rose-deep);">Aesthetic Lab · Meta Ad Library &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="grids" data-reveal style="background: var(--surface-page); padding: var(--sp-8) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-7);">
+      <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.SectionHeader" title="The grids" size="l" hint-size="100%,150px"></x-import>
+      <div style="display: flex; flex-wrap: wrap; gap: var(--sp-8); justify-content: center;">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);">
+          <div style="width: 300px; aspect-ratio: 300 / 620; background: #43302e; border-radius: 46px; padding: 12px; box-shadow: 0 30px 60px -30px rgba(67,48,46,.55);">
+            <div style="position: relative; width: 100%; height: 100%; border-radius: 34px; overflow: hidden; background: var(--blush);">
+              <img src="assets/grid-aesthetic.png" alt="@aestheticlab_giftynp Instagram grid" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+              <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 120px; height: 26px; background: #43302e; border-radius: 0 0 16px 16px;"></div>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/aestheticlab_giftynp/" target="_blank" rel="noopener" style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--espresso);" style-hover="color: var(--rose-deep);">@aestheticlab_giftynp</a>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);">
+          <div style="width: 300px; aspect-ratio: 300 / 620; background: #43302e; border-radius: 46px; padding: 12px; box-shadow: 0 30px 60px -30px rgba(67,48,46,.55);">
+            <div style="position: relative; width: 100%; height: 100%; border-radius: 34px; overflow: hidden; background: var(--blush);">
+              <img src="assets/grid-delsoul.png" alt="@delsoulcollective Instagram grid" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+              <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 120px; height: 26px; background: #43302e; border-radius: 0 0 16px 16px;"></div>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/delsoulcollective/" target="_blank" rel="noopener" style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--espresso);" style-hover="color: var(--rose-deep);">@delsoulcollective</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" data-reveal style="background: var(--surface-warm); padding: var(--sp-8) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-7);">
+      <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.SectionHeader" title="Experience" size="l" hint-size="100%,150px"></x-import>
+      <div style="display: flex; flex-direction: column; gap: var(--sp-6);">
+        <div style="display: flex; flex-direction: column; gap: var(--sp-3);">
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--sp-3);">
+            <h3 style="margin: 0; font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-m); letter-spacing: var(--track-display-s); line-height: 1.1; color: var(--text-display);">Content Creator</h3>
+            <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--rose-deep);">April 2026 – Present</span>
+          </div>
+          <p style="margin: 0; font-family: var(--font-sans); font-size: var(--fs-label-l); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Aesthetic Lab Inc. &nbsp;·&nbsp; Modesto, Stockton &amp; Turlock, CA</p>
+          <p style="margin: 0; max-width: 74ch; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--text-body); text-wrap: pretty;">Lead content creator for a 3-location medspa, owning organic and paid social strategy across Instagram, TikTok, Meta, LinkedIn, YouTube, and Pinterest. Plan, script, film, and edit in-clinic video content (treatments, testimonials, provider features, and trend-driven Reels) while producing monthly paid Meta ad creative with multiple visually distinct variations to optimize algorithmic ad distribution and A/B testing. Build and maintain content calendars, partner directly with nurse injectors and providers to coordinate filming, and ensure every asset meets HIPAA, patient-consent, and healthcare-marketing compliance standards. Proficient in Canva, CapCut, and AI-assisted content workflows.</p>
+        </div>
+        <div style="height: var(--rule-w); background: var(--border-hairline);"></div>
+        <div style="display: flex; flex-direction: column; gap: var(--sp-3);">
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--sp-3);">
+            <h3 style="margin: 0; font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-m); letter-spacing: var(--track-display-s); line-height: 1.1; color: var(--text-display);">Co-founder &amp; Social Media Lead</h3>
+            <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--rose-deep);">Central Valley, CA</span>
+          </div>
+          <p style="margin: 0; font-family: var(--font-sans); font-size: var(--fs-label-l); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Del Soul Collective &nbsp;·&nbsp; Wellness events &amp; apparel</p>
+          <p style="margin: 0; max-width: 74ch; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--text-body); text-wrap: pretty;">Co-founder and social media lead for Del Soul Collective, a Central Valley wellness events and apparel brand, where I built the brand's content strategy from the ground up, writing and designing Instagram and TikTok content that drove ticket sales for pop-up Pilates and Yoga events. Developed a consistent visual identity and brand voice, produced platform-specific copy (hook-first captions, urgency-driven promotions, hashtag strategy), and managed content in Canva across flyers, stories, and event promotion. Experienced in building community engagement through local venue and vendor partnerships in the Central Valley, with a strong eye for boutique fitness branding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" data-reveal style="background: var(--surface-page); padding: var(--sp-8) var(--gutter);">
+    <div style="max-width: var(--container-narrow); margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-6);">
+      <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.SectionHeader" title="What I do" size="l" hint-size="100%,150px"></x-import>
+      <div>
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.MenuRow" name="Short-form video" price="Reels · TikTok" note="Plan, script, film and edit Reels, TikToks and trend-driven video, start to finish." hint-size="100%,90px"></x-import>
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.MenuRow" name="Paid ad creative" price="Meta" note="Monthly Meta ad creative in multiple visually distinct variations, built for A/B testing and algorithmic distribution." hint-size="100%,90px"></x-import>
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.MenuRow" name="Content strategy & calendars" price="6 platforms" note="Content calendars planned and maintained across Instagram, TikTok, Meta, YouTube, LinkedIn and Pinterest." hint-size="100%,90px"></x-import>
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.MenuRow" name="Brand & visual identity" price="Canva · Adobe CC" note="A consistent look, voice and copy: from hook-first captions to finished flyers, stories and graphics." hint-size="100%,90px"></x-import>
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.MenuRow" name="Community & partnerships" price="Central Valley" note="Local venue and vendor partnerships that turn attention into ticket sales and booked appointments." hint-size="100%,90px"></x-import>
+      </div>
+    </div>
+  </section>
+
+  <section data-reveal style="background: var(--blush); padding: calc(var(--sp-8) + var(--sp-3)) var(--gutter);">
+    <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-5); align-items: flex-start;">
+      <p style="margin: 0; font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-l); line-height: var(--lh-display-s); letter-spacing: var(--track-display-s); color: var(--espresso); text-wrap: balance;">I don't post and hope. Every reel opens with a hook, every month ships tested ad creative, and the calendar <span class="accent" style="color: var(--rose-deep);">never goes quiet.</span></p>
+      <p style="margin: 0; max-width: 54ch; font-size: var(--fs-body-l); line-height: 1.5; color: var(--mocha);">That's how 2M+ views happened in 90 days: a system, not a lucky post.</p>
+    </div>
+  </section>
+
+  <section id="about" data-reveal style="background: var(--surface-warm); padding: var(--sp-8) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--sp-8); align-items: center;">
+      <div style="max-width: 440px; width: 100%;">
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.Frame" ratio="4 / 5" tone="warm" label="Adrien Aguirre" slot-id="about-portrait" hint-size="100%,440px"></x-import>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: var(--sp-4);">
+        <h2 style="margin: 0; font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-m); line-height: var(--lh-display-s); letter-spacing: var(--track-display-s); color: var(--text-display); text-wrap: balance;">About me</h2>
+        <p style="margin: 0; max-width: 56ch; font-size: var(--fs-body-l); line-height: var(--lh-body); color: var(--text-body); text-wrap: pretty;">I'm a content creator based in Modesto, working across the Central Valley and remotely. I've spent the last few years learning what makes people in fitness and wellness stop scrolling, and how to turn that attention into booked classes and sold-out events.</p>
+        <p style="margin: 0; max-width: 56ch; font-size: var(--fs-body-l); line-height: var(--lh-body); color: var(--text-body); text-wrap: pretty;">I co-founded Del Soul Collective, a Central Valley wellness events and apparel brand, and I lead content for a three-location medspa. I have a strong eye for boutique fitness branding, I work fast in Canva and CapCut, and <span class="accent" style="color: var(--rose-deep);">I sweat the details.</span></p>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--sp-4); margin-top: var(--sp-2); padding-top: var(--sp-4); border-top: var(--hairline);">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">Modesto, CA</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">@xdrien</span>
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--text-muted);">(209) 481-9342</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" data-reveal style="background: var(--surface-hero); color: var(--paper); padding: calc(var(--sp-8) + var(--sp-3)) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--sp-7);">
+      <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.SectionHeader" tone="deep" title="Let's make your feed impossible to scroll past." accent="impossible to scroll past" size="l" hint-size="100%,170px"></x-import>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--sp-5);">
+        <a href="https://www.instagram.com/xdrien/" style="display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5); border: 1px solid var(--border-on-deep); border-radius: var(--radius-1); color: var(--paper);" style-hover="border-color: var(--buttermilk);">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Instagram</span>
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--buttermilk);">@xdrien</span>
+        </a>
+        <a href="https://www.tiktok.com/@xdrien" style="display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5); border: 1px solid var(--border-on-deep); border-radius: var(--radius-1); color: var(--paper);" style-hover="border-color: var(--buttermilk);">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">TikTok</span>
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--buttermilk);">@xdrien</span>
+        </a>
+        <a href="tel:+12094819342" style="display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5); border: 1px solid var(--border-on-deep); border-radius: var(--radius-1); color: var(--paper);" style-hover="border-color: var(--buttermilk);">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Call or text</span>
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--buttermilk);">(209) 481-9342</span>
+        </a>
+        <a href="mailto:adrien@delsoulcollective.com" style="display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5); border: 1px solid var(--border-on-deep); border-radius: var(--radius-1); color: var(--paper);" style-hover="border-color: var(--buttermilk);">
+          <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Email</span>
+          <span style="font-family: var(--font-display); font-weight: var(--fw-display); font-size: var(--fs-display-s); letter-spacing: var(--track-display-s); color: var(--buttermilk); word-break: break-word;">adrien@delsoulcollective.com</span>
+        </a>
+      </div>
+      <div>
+        <x-import component-from-global-scope="ParasolDesignSystem_5a4a11.Button" tone="paper" href="https://www.instagram.com/xdrien/" hint-size="240px,52px">Message me on Instagram</x-import>
+      </div>
+    </div>
+  </section>
+
+  <div style="height: var(--sp-2); background-image: var(--stripe-band); background-size: calc(var(--stripe-w) * 2) 100%;"></div>
+  <footer style="background: var(--espresso-deep); color: var(--paper); padding: var(--sp-7) var(--gutter);">
+    <div style="max-width: var(--container); margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--sp-6); align-items: end;">
+      <div style="display: flex; flex-direction: column; gap: var(--sp-2);">
+        <span style="font-family: var(--font-accent); font-style: italic; font-size: 1.9rem; letter-spacing: var(--track-accent); color: var(--paper); line-height: 1;">Adrien Aguirre</span>
+        <span style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper-70);">Content creator · Modesto, California</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: var(--sp-2);">
+        <a href="https://www.instagram.com/xdrien/" style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper);" style-hover="color: var(--buttermilk);">Instagram @xdrien</a>
+        <a href="https://www.tiktok.com/@xdrien" style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper);" style-hover="color: var(--buttermilk);">TikTok @xdrien</a>
+        <a href="tel:+12094819342" style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper);" style-hover="color: var(--buttermilk);">(209) 481-9342</a>
+        <a href="mailto:adrien@delsoulcollective.com" style="font-family: var(--font-sans); font-size: var(--fs-label); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: var(--track-label); color: var(--paper);" style-hover="color: var(--buttermilk);">adrien@delsoulcollective.com</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;accentColor&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;Blush&quot;, &quot;Warm gold&quot;, &quot;Powder blue&quot;], &quot;default&quot;: &quot;Blush&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Theme&quot; },
+  &quot;recipient&quot;: { &quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Squlpt Pilates&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Content&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const themes = {
+      "Blush": { blush: "oklch(90% 0.05 14)", blushSoft: "oklch(95.5% 0.028 20)", rose: "oklch(70% 0.13 12)", roseDeep: "oklch(55% 0.155 15)" },
+      "Warm gold": { blush: "oklch(93% 0.058 92)", blushSoft: "oklch(96.5% 0.03 95)", rose: "oklch(72% 0.11 70)", roseDeep: "oklch(53.7% 0.15 33)" },
+      "Powder blue": { blush: "oklch(87.6% 0.033 229)", blushSoft: "oklch(95% 0.02 232)", rose: "oklch(62% 0.09 245)", roseDeep: "oklch(50% 0.11 250)" }
+    };
+    const t = themes[this.props.accentColor] || themes["Blush"];
+    const recipient = (this.props.recipient && String(this.props.recipient).trim()) || "Squlpt Pilates";
+    return {
+      blush: t.blush, blushSoft: t.blushSoft, rose: t.rose, roseDeep: t.roseDeep,
+      recipient,
+      kicker: "A portfolio for " + recipient,
+      contactLead: "I'd love to talk about " + recipient + ". Here's the fastest way to reach me.",
+      footerNote: "Prepared for " + recipient + " · 2026",
+      navLinks: [
+        { label: "Work", href: "#work" },
+        { label: "Experience", href: "#experience" },
+        { label: "What I do", href: "#skills" },
+        { label: "About", href: "#about" }
+      ],
+      navCta: { label: "Get in touch", href: "#contact" },
+      platforms: ["Instagram", "TikTok", "Meta Ads", "YouTube", "LinkedIn", "Pinterest", "Canva", "CapCut", "Adobe Creative Cloud", "AI-assisted workflows"]
+    };
+  }
+
+  componentDidMount() {
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const vh = () => window.innerHeight || 800;
+    const processIG = () => { try { window.instgrm && window.instgrm.Embeds && window.instgrm.Embeds.process(); } catch (e) {} };
+    [400, 1500, 3000, 5000].forEach((t) => setTimeout(processIG, t));
+
+    document.querySelectorAll("[data-vidslot]").forEach((slot) => {
+      const video = slot.querySelector("video");
+      const ph = slot.querySelector("[data-vidph]");
+      const input = slot.querySelector("input[type=file]");
+      if (!video) return;
+      const isVid = (f) => f && (/^video\//.test(f.type) || /\.(mp4|mov|m4v|webm)$/i.test(f.name || ""));
+      const label = ph ? ph.querySelector("span:last-child") : null;
+      const load = (file) => {
+        if (!isVid(file)) { if (label) label.textContent = "Video files only"; return; }
+        video.src = URL.createObjectURL(file);
+        video.muted = true; video.defaultMuted = true; video.loop = true; video.autoplay = true; video.setAttribute("playsinline", "");
+        video.play().catch(() => {});
+        video.style.display = "block"; if (ph) ph.style.display = "none";
+        video.onerror = () => { video.style.display = "none"; if (ph) ph.style.display = "flex"; if (label) label.textContent = "Use an MP4 (H.264)"; };
+        video.play().catch(() => {});
+      };
+      video.addEventListener("loadedmetadata", () => {
+        if (video.videoWidth && video.videoHeight) slot.style.aspectRatio = video.videoWidth + " / " + video.videoHeight;
+      });
+      video.muted = true; video.defaultMuted = true; video.loop = true;
+      video.addEventListener("ended", () => { video.currentTime = 0; video.play().catch(() => {}); });
+      if (video.getAttribute("src")) { video.play().catch(() => {}); }
+      slot.addEventListener("dragover", (e) => { e.preventDefault(); slot.style.outline = "2px dashed var(--rose-deep)"; slot.style.outlineOffset = "-4px"; });
+      slot.addEventListener("dragleave", () => { slot.style.outline = "none"; });
+      slot.addEventListener("drop", (e) => { e.preventDefault(); slot.style.outline = "none"; const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; load(f); });
+      if (ph) ph.addEventListener("click", () => { if (input) input.click(); });
+      if (input) input.addEventListener("change", () => load(input.files[0]));
+      video.addEventListener("click", () => { video.muted = !video.muted; video.defaultMuted = video.muted; if (!video.muted) video.play().catch(() => {}); });
+    });
+
+    const reveals = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
+    const show = (el) => { el.style.opacity = "1"; el.style.transform = "none"; };
+    const arm = (el) => {
+      el.style.opacity = "0";
+      el.style.transform = "translateY(22px)";
+      el.style.transition = "opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1)";
+      el.style.willChange = "opacity, transform";
+    };
+    if (reduce) {
+      reveals.forEach(show);
+    } else {
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((e) => { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+      }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+      reveals.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < vh() * 0.92) { /* already in view: leave painted */ }
+        else { arm(el); io.observe(el); }
+      });
+      this._wd = setTimeout(() => reveals.forEach(show), 600);
+    }
+    window.addEventListener("beforeprint", () => reveals.forEach(show));
+
+    Array.prototype.slice.call(document.querySelectorAll(".work-tile")).forEach((tile) => {
+      const src = tile.getAttribute("data-video");
+      if (!src) return;
+      const media = tile.querySelector(".work-media");
+      if (!media) return;
+      const slot = media.querySelector("image-slot"); if (slot) slot.remove();
+      const badge = media.querySelector("[data-playbadge]"); if (badge) badge.remove();
+      const v = document.createElement("video");
+      v.src = src; v.controls = true; v.playsInline = true; v.preload = "metadata";
+      const poster = tile.getAttribute("data-poster"); if (poster) v.poster = poster;
+      v.setAttribute("style", "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--espresso)");
+      media.appendChild(v);
+    });
+
+    const nums = Array.prototype.slice.call(document.querySelectorAll("[data-countup]"));
+    nums.forEach((el) => {
+      const to = parseFloat(el.getAttribute("data-countup"));
+      const final = el.textContent;
+      if (reduce || !isFinite(to)) return;
+      const suffix = el.getAttribute("data-suffix") || "";
+      const fmt = el.getAttribute("data-format");
+      const fmtv = (v) => {
+        if (fmt === "short") {
+          if (v >= 1e6) { const m = v / 1e6; return (m >= 10 ? Math.round(m) : m.toFixed(1).replace(/\.0$/, "")) + "M"; }
+          if (v >= 1e3) { return Math.round(v / 1e3) + "K"; }
+          return Math.round(v).toString();
+        }
+        if (fmt === "comma") return Math.round(v).toLocaleString("en-US");
+        return Math.round(v).toString();
+      };
+      let started = false;
+      const run = () => {
+        if (started) return; started = true;
+        const dur = 1500, t0 = performance.now();
+        const tick = (now) => {
+          const p = Math.min(1, (now - t0) / dur);
+          const e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmtv(to * e) + suffix;
+          if (p < 1) requestAnimationFrame(tick); else el.textContent = final;
+        };
+        requestAnimationFrame(tick);
+      };
+      const r = el.getBoundingClientRect();
+      if (r.top < vh() * 0.92) { run(); }
+      else {
+        const io2 = new IntersectionObserver((es) => {
+          es.forEach((en) => { if (en.isIntersecting) { run(); io2.unobserve(en.target); } });
+        }, { threshold: 0.35 });
+        io2.observe(el);
+      }
+    });
+  }
+
+  componentWillUnmount() { if (this._wd) clearTimeout(this._wd); }
+}
+</script>
+</body>
+</html>

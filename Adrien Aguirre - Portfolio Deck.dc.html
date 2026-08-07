@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#43302e"/>
+  <text x="200" y="252" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="176" fill="#fff1b5" text-anchor="middle">AA</text>
+</svg>
+</template>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/elevation.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/patterns.css">
+  <link rel="stylesheet" href="_ds/parasol-design-system-5a4a112a-af22-48b6-9499-3f3fcb51e5ec/tokens/base.css">
+  <script src="image-slot.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #d9d3cb; }
+    .cap { font-family: var(--font-sans); font-weight: var(--fw-label); text-transform: uppercase; letter-spacing: 0.14em; }
+    .disp { font-family: var(--font-display); font-weight: var(--fw-display); letter-spacing: -0.03em; line-height: 1.02; margin: 0; }
+    .acc { font-family: var(--font-accent); font-style: italic; font-weight: 400; letter-spacing: 0.01em; }
+    .body { font-family: var(--font-sans); line-height: 1.5; }
+    a { text-decoration: none; color: inherit; }
+    .dots { flex: 1 1 auto; height: 0; border-bottom: 3px dotted color-mix(in oklab, var(--mocha) 40%, transparent); transform: translateY(-8px); }
+  </style>
+</helmet>
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+  <!-- 1 · TITLE -->
+  <section data-document-role="page" data-label="Title" style="background: #43302e; padding: 120px 130px; display: flex; flex-direction: column; justify-content: space-between;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+      <span class="cap" style="font-size: 24px; color: var(--buttermilk);">Portfolio · Social Media Creator</span>
+      <span class="cap" style="font-size: 24px; color: rgba(255,241,181,0.7);">For Squlpt Pilates</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 34px; max-width: 1400px;">
+      <h1 class="disp" style="font-size: 200px; color: var(--paper);">Adrien Aguirre</h1>
+      <p class="disp" style="font-size: 68px; color: var(--paper); line-height: 1.08; letter-spacing: -0.02em;">I make beauty and wellness brands look <span class="acc" style="color: var(--buttermilk);">as good online</span> as they feel in the room.</p>
+    </div>
+    <div style="display: flex; gap: 48px; align-items: center; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.22);">
+      <span class="cap" style="font-size: 26px; color: var(--paper);">@xdrien · Instagram &amp; TikTok</span>
+      <span class="cap" style="font-size: 26px; color: rgba(247,246,244,0.7);">Modesto, California</span>
+      <span class="cap" style="font-size: 26px; color: rgba(247,246,244,0.7);">(209) 481-9342</span>
+    </div>
+  </section>
+
+  <!-- 2 · STATS -->
+  <section data-document-role="page" data-label="The numbers" style="background: #3b2a28; padding: 120px 130px; display: flex; flex-direction: column; justify-content: center; gap: 70px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 60px;">
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <span class="disp" style="font-size: 340px; color: var(--buttermilk); line-height: 0.8;">2M+</span>
+        <span class="cap" style="font-size: 30px; color: rgba(247,246,244,0.75);">Views in the last 90 days</span>
+      </div>
+      <p class="disp" style="font-size: 54px; color: var(--paper); max-width: 620px; line-height: 1.12; letter-spacing: -0.02em;">Reach that turns into <span class="acc" style="color: var(--buttermilk);">booked appointments</span> and sold-out events.</p>
+    </div>
+    <div style="height: 1px; background: rgba(255,255,255,0.22);"></div>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 50px;">
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span class="disp" style="font-size: 110px; color: var(--buttermilk);">6</span><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">Platforms managed</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span class="disp" style="font-size: 110px; color: var(--buttermilk);">3</span><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">Clinic locations</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span class="disp" style="font-size: 110px; color: var(--buttermilk);">2</span><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">Brands I create for</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span class="disp" style="font-size: 110px; color: var(--buttermilk);">90</span><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">Days to 2M views</span></div>
+    </div>
+  </section>
+
+  <!-- 3 · SELECTED WORK -->
+  <section data-document-role="page" data-label="Selected work" style="background: var(--paper); padding: 110px 130px; display: flex; flex-direction: column; gap: 46px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 60px;">
+      <h2 class="disp" style="font-size: 104px; color: var(--espresso);">Selected work</h2>
+      <p class="body" style="font-size: 28px; color: var(--mocha); max-width: 560px; margin: 0;">Treatment reels, provider features, testimonials, trend content and paid creative. In Canva, paste a reel link on any tile to embed it.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 30px; flex: 1;">
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-1" shape="rect" fit="cover" radius="0" placeholder="Treatment reel" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Treatment reel</span><a href="https://www.instagram.com/aestheticlab_giftynp/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-2" shape="rect" fit="cover" radius="0" placeholder="Provider feature" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Provider feature</span><a href="https://www.instagram.com/aestheticlab_giftynp/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-3" shape="rect" fit="cover" radius="0" placeholder="Client testimonial" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Testimonial</span><a href="https://www.instagram.com/aestheticlab_giftynp/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-4" shape="rect" fit="cover" radius="0" placeholder="Trend Reel" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Trend Reel</span><a href="https://www.instagram.com/delsoulcollective/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-5" shape="rect" fit="cover" radius="0" placeholder="Event promo" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Event promo</span><a href="https://www.instagram.com/delsoulcollective/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-6" shape="rect" fit="cover" radius="0" placeholder="Paid ad creative" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Paid ad</span><a href="https://www.instagram.com/aestheticlab_giftynp/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-7" shape="rect" fit="cover" radius="0" placeholder="Studio session" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Studio session</span><a href="https://www.instagram.com/delsoulcollective/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+      <div style="display: flex; flex-direction: column; gap: 12px;"><div style="position: relative; flex: 1; border-radius: 4px; overflow: hidden; background: #f6d7dc;"><image-slot id="d-work-8" shape="rect" fit="cover" radius="0" placeholder="Brand graphic" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot></div><div style="display: flex; justify-content: space-between; align-items: baseline;"><span class="cap" style="font-size: 20px; color: var(--mocha);">Brand graphic</span><a href="https://www.instagram.com/aestheticlab_giftynp/" class="cap" style="font-size: 20px; color: #b25563;">Watch</a></div></div>
+    </div>
+  </section>
+
+  <!-- 4 · THE GRIDS -->
+  <section data-document-role="page" data-label="The grids" style="background: var(--paper); padding: 110px 130px; display: flex; flex-direction: column; gap: 40px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 60px;">
+      <h2 class="disp" style="font-size: 104px; color: var(--espresso);">The grids</h2>
+      <p class="body" style="font-size: 28px; color: var(--mocha); max-width: 560px; margin: 0;">Both feeds, end to end. Drop a screenshot of each Instagram grid onto a phone.</p>
+    </div>
+    <div style="flex: 1; display: flex; justify-content: center; align-items: center; gap: 120px;">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 28px;">
+        <div style="width: 320px; height: 620px; background: #43302e; border-radius: 52px; padding: 13px; box-shadow: 0 40px 70px -35px rgba(67,48,46,0.55);">
+          <div style="position: relative; width: 100%; height: 100%; border-radius: 40px; overflow: hidden; background: #f6d7dc;">
+            <image-slot id="d-grid-al" shape="rect" fit="cover" radius="0" placeholder="Instagram grid — @aestheticlab_giftynp" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot>
+            <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 130px; height: 28px; background: #43302e; border-radius: 0 0 18px 18px;"></div>
+          </div>
+        </div>
+        <a href="https://www.instagram.com/aestheticlab_giftynp/" class="disp" style="font-size: 34px; color: var(--espresso);">@aestheticlab_giftynp</a>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 28px;">
+        <div style="width: 320px; height: 620px; background: #43302e; border-radius: 52px; padding: 13px; box-shadow: 0 40px 70px -35px rgba(67,48,46,0.55);">
+          <div style="position: relative; width: 100%; height: 100%; border-radius: 40px; overflow: hidden; background: #f6d7dc;">
+            <image-slot id="d-grid-ds" shape="rect" fit="cover" radius="0" placeholder="Instagram grid — @delsoulcollective" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot>
+            <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 130px; height: 28px; background: #43302e; border-radius: 0 0 18px 18px;"></div>
+          </div>
+        </div>
+        <a href="https://www.instagram.com/delsoulcollective/" class="disp" style="font-size: 34px; color: var(--espresso);">@delsoulcollective</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · EXPERIENCE — AESTHETIC LAB -->
+  <section data-document-role="page" data-label="Experience — Aesthetic Lab" style="background: var(--paper-warm); padding: 120px 130px; display: flex; flex-direction: column; gap: 44px;">
+    <span class="cap" style="font-size: 26px; color: #b25563;">Experience · 01</span>
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 40px;">
+      <h2 class="disp" style="font-size: 96px; color: var(--espresso);">Content Creator</h2>
+      <span class="cap" style="font-size: 28px; color: #b25563; white-space: nowrap;">April 2026 – Present</span>
+    </div>
+    <span class="cap" style="font-size: 26px; color: var(--mocha);">Aesthetic Lab Inc. &nbsp;·&nbsp; Modesto, Stockton &amp; Turlock, CA</span>
+    <p class="body" style="font-size: 34px; color: var(--espresso); max-width: 1560px; margin: 0; line-height: 1.5;">Lead content creator for a 3-location medspa, owning organic and paid social strategy across Instagram, TikTok, Meta, LinkedIn, YouTube, and Pinterest. Plan, script, film, and edit in-clinic video content — treatments, testimonials, provider features, and trend-driven Reels — while producing monthly paid Meta ad creative with multiple visually distinct variations to optimize algorithmic ad distribution and A/B testing. Build and maintain content calendars, partner directly with nurse injectors and providers to coordinate filming, and ensure every asset meets HIPAA, patient-consent, and healthcare-marketing compliance standards. Proficient in Canva, CapCut, and AI-assisted content workflows.</p>
+  </section>
+
+  <!-- 6 · EXPERIENCE — DEL SOUL -->
+  <section data-document-role="page" data-label="Experience — Del Soul" style="background: var(--paper-warm); padding: 120px 130px; display: flex; flex-direction: column; gap: 44px;">
+    <span class="cap" style="font-size: 26px; color: #b25563;">Experience · 02</span>
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 40px;">
+      <h2 class="disp" style="font-size: 96px; color: var(--espresso);">Co-founder &amp; Social Lead</h2>
+      <span class="cap" style="font-size: 28px; color: #b25563; white-space: nowrap;">Central Valley, CA</span>
+    </div>
+    <span class="cap" style="font-size: 26px; color: var(--mocha);">Del Soul Collective &nbsp;·&nbsp; Wellness events &amp; apparel</span>
+    <p class="body" style="font-size: 34px; color: var(--espresso); max-width: 1560px; margin: 0; line-height: 1.5;">Co-founder and social media lead for Del Soul Collective, a Central Valley wellness events and apparel brand, where I built the brand's content strategy from the ground up — writing and designing Instagram and TikTok content that drove ticket sales for pop-up Pilates and Yoga events. Developed a consistent visual identity and brand voice, produced platform-specific copy (hook-first captions, urgency-driven promotions, hashtag strategy), and managed content in Canva across flyers, stories, and event promotion. Experienced in building community engagement through local venue and vendor partnerships in the Central Valley, with a strong eye for boutique fitness branding.</p>
+  </section>
+
+  <!-- 7 · WHAT I DO -->
+  <section data-document-role="page" data-label="What I do" style="background: var(--paper); padding: 110px 130px; display: flex; flex-direction: column; gap: 30px;">
+    <h2 class="disp" style="font-size: 84px; color: var(--espresso); margin-bottom: 0;">What I do</h2>
+    <div style="display: flex; flex-direction: column;">
+      <div style="padding: 11px 0; border-bottom: 1px solid color-mix(in oklab, var(--mocha) 22%, transparent);"><div style="display: flex; align-items: baseline; gap: 24px;"><span class="disp" style="font-size: 48px; color: var(--espresso);">Short-form video</span><span class="dots"></span><span class="cap" style="font-size: 24px; color: var(--mocha);">Reels · TikTok</span></div><p class="body" style="font-size: 26px; color: var(--mocha); margin: 8px 0 0;">Plan, script, film and edit Reels, TikToks and trend-driven video, start to finish.</p></div>
+      <div style="padding: 11px 0; border-bottom: 1px solid color-mix(in oklab, var(--mocha) 22%, transparent);"><div style="display: flex; align-items: baseline; gap: 24px;"><span class="disp" style="font-size: 48px; color: var(--espresso);">Paid ad creative</span><span class="dots"></span><span class="cap" style="font-size: 24px; color: var(--mocha);">Meta</span></div><p class="body" style="font-size: 26px; color: var(--mocha); margin: 8px 0 0;">Monthly Meta ad creative in multiple visually distinct variations, built for A/B testing.</p></div>
+      <div style="padding: 11px 0; border-bottom: 1px solid color-mix(in oklab, var(--mocha) 22%, transparent);"><div style="display: flex; align-items: baseline; gap: 24px;"><span class="disp" style="font-size: 48px; color: var(--espresso);">Content strategy &amp; calendars</span><span class="dots"></span><span class="cap" style="font-size: 24px; color: var(--mocha);">6 platforms</span></div><p class="body" style="font-size: 26px; color: var(--mocha); margin: 8px 0 0;">Calendars planned and maintained across Instagram, TikTok, Meta, YouTube, LinkedIn and Pinterest.</p></div>
+      <div style="padding: 11px 0; border-bottom: 1px solid color-mix(in oklab, var(--mocha) 22%, transparent);"><div style="display: flex; align-items: baseline; gap: 24px;"><span class="disp" style="font-size: 48px; color: var(--espresso);">Brand &amp; visual identity</span><span class="dots"></span><span class="cap" style="font-size: 24px; color: var(--mocha);">Canva · Adobe CC</span></div><p class="body" style="font-size: 26px; color: var(--mocha); margin: 8px 0 0;">A consistent look, voice and copy: from hook-first captions to finished flyers and graphics.</p></div>
+      <div style="padding: 11px 0;"><div style="display: flex; align-items: baseline; gap: 24px;"><span class="disp" style="font-size: 48px; color: var(--espresso);">Community &amp; partnerships</span><span class="dots"></span><span class="cap" style="font-size: 24px; color: var(--mocha);">Central Valley</span></div><p class="body" style="font-size: 26px; color: var(--mocha); margin: 8px 0 0;">Local venue and vendor partnerships that turn attention into ticket sales and booked appointments.</p></div>
+    </div>
+  </section>
+
+  <!-- 8 · ABOUT -->
+  <section data-document-role="page" data-label="About" style="background: var(--paper-warm); padding: 120px 130px; display: flex; align-items: center; gap: 100px;">
+    <div style="width: 560px; height: 800px; flex: none; border-radius: 4px; overflow: hidden; background: #f6d7dc; position: relative;">
+      <image-slot id="d-about" shape="rect" fit="cover" radius="0" placeholder="Adrien Aguirre" style="position:absolute;inset:0;width:100%;height:100%;"></image-slot>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 34px;">
+      <h2 class="disp" style="font-size: 104px; color: var(--espresso);">About me</h2>
+      <p class="body" style="font-size: 34px; color: var(--espresso); max-width: 900px; margin: 0; line-height: 1.5;">I'm a content creator based in Modesto, working across the Central Valley and remotely. I've spent the last few years learning what makes people in beauty, fitness and wellness stop scrolling, and how to turn that attention into booked appointments and sold-out events.</p>
+      <p class="body" style="font-size: 34px; color: var(--espresso); max-width: 900px; margin: 0; line-height: 1.5;">I co-founded Del Soul Collective and lead content for a three-location medspa. I have a strong eye for boutique fitness branding, I work fast in Canva and CapCut, and <span class="acc" style="color: #b25563;">I sweat the details.</span></p>
+      <div style="display: flex; gap: 40px; padding-top: 24px; border-top: 1px solid color-mix(in oklab, var(--mocha) 30%, transparent);">
+        <span class="cap" style="font-size: 24px; color: var(--mocha);">Modesto, CA</span>
+        <span class="cap" style="font-size: 24px; color: var(--mocha);">@xdrien</span>
+        <span class="cap" style="font-size: 24px; color: var(--mocha);">(209) 481-9342</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · CONTACT -->
+  <section data-document-role="page" data-label="Contact" style="background: #43302e; padding: 120px 130px; display: flex; flex-direction: column; justify-content: center; gap: 70px;">
+    <h2 class="disp" style="font-size: 116px; color: var(--paper); max-width: 1500px; line-height: 1.04;">Let's make your feed <span class="acc" style="color: var(--buttermilk);">impossible to scroll past.</span></h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px;">
+      <a href="https://www.instagram.com/xdrien/" style="display: flex; flex-direction: column; gap: 14px; padding: 44px; border: 1px solid rgba(255,255,255,0.24); border-radius: 4px;"><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">Instagram</span><span class="disp" style="font-size: 46px; color: var(--buttermilk);">@xdrien</span></a>
+      <a href="https://www.tiktok.com/@xdrien" style="display: flex; flex-direction: column; gap: 14px; padding: 44px; border: 1px solid rgba(255,255,255,0.24); border-radius: 4px;"><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">TikTok</span><span class="disp" style="font-size: 46px; color: var(--buttermilk);">@xdrien</span></a>
+      <a href="tel:+12094819342" style="display: flex; flex-direction: column; gap: 14px; padding: 44px; border: 1px solid rgba(255,255,255,0.24); border-radius: 4px;"><span class="cap" style="font-size: 24px; color: rgba(247,246,244,0.7);">Call or text</span><span class="disp" style="font-size: 46px; color: var(--buttermilk);">(209) 481-9342</span></a>
+    </div>
+  </section>
+
+</x-import>
+</x-dc>
+</body>
+</html>
