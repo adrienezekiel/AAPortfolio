@@ -37,6 +37,10 @@
     .ig-cell { min-width: 0; }
     .ig-cell .instagram-media, .ig-cell iframe.instagram-media { min-width: 0 !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; }
     @media (max-width: 960px) { .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+    @media (max-width: 860px) {
+      nav[aria-label="Primary"] > *:not(.parasol-nav-toggle) { display: none !important; }
+      .parasol-nav-toggle { display: flex !important; }
+    }
     @media (max-width: 560px) { :root { --gutter: 22px; } .ig-grid { grid-template-columns: 1fr !important; } }
     .accent { font-family: var(--font-accent); font-style: italic; font-weight: 400; letter-spacing: var(--track-accent); }
     .work-media [data-playbadge] { display: none !important; }
@@ -462,3 +466,4 @@ class Component extends DCLogic {
 </script>
 </body>
 </html>
+
